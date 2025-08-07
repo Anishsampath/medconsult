@@ -9,6 +9,39 @@
   --heading-colour: #003366;
 }
 
+/* Top bar styling */
+.top-bar {
+  background-color: #f5f9fc;
+  color: var(--text-colour);
+  font-size: 0.85rem;
+  padding: 5px 0;
+}
+.top-bar a {
+  color: inherit;
+  text-decoration: none;
+}
+.top-bar i {
+  color: var(--primary-colour);
+  margin-right: 5px;
+}
+
+/* Stats section */
+#stats h3 {
+  font-size: 2.5rem;
+  color: var(--primary-colour);
+  margin-bottom: 10px;
+}
+#stats p {
+  margin-bottom: 0;
+}
+
+/* Icons for steps, treatments and reasons */
+.step-icon {
+  font-size: 2rem;
+  color: var(--primary-colour);
+  margin-bottom: 10px;
+}
+
 body {
   font-family: 'Roboto', Arial, sans-serif;
   color: var(--text-colour);
@@ -19,6 +52,7 @@ body {
 /* Navbar styling */
 .navbar {
   background-color: var(--primary-colour);
+  top: 40px; /* account for the top bar height */
 }
 .navbar-brand, .navbar-nav .nav-link {
   color: #ffffff !important;
