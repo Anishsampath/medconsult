@@ -1,0 +1,119 @@
+/* Custom styles for the medical tourism consultant website */
+
+/* Root variables for easy colour changes */
+:root {
+  --primary-colour: #005c99; /* deep blue for professionalism */
+  --secondary-colour: #f2f8fc; /* light blue for background sections */
+  --accent-colour: #007bff; /* accent colour matching Bootstrap primary */
+  --text-colour: #333333;
+  --heading-colour: #003366;
+}
+
+body {
+  font-family: 'Roboto', Arial, sans-serif;
+  color: var(--text-colour);
+  line-height: 1.6;
+  background-color: #ffffff;
+}
+
+/* Navbar styling */
+.navbar {
+  background-color: var(--primary-colour);
+}
+.navbar-brand, .navbar-nav .nav-link {
+  color: #ffffff !important;
+}
+.navbar-nav .nav-link:hover,
+.navbar-nav .nav-link.active {
+  color: #dceeff !important;
+}
+
+/* Hero section */
+.hero {
+  background-image: url('https://images.unsplash.com/photo-1498598455505-43c437b1e3aa?auto=format&fit=crop&w=1600&q=80');
+  background-size: cover;
+  background-position: center;
+  color: #ffffff;
+  padding: 100px 0;
+  position: relative;
+}
+.hero::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.5);
+}
+.hero .container {
+  position: relative;
+  z-index: 2;
+}
+.hero h1 {
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+.hero p {
+  font-size: 1.2rem;
+}
+.hero .btn-primary {
+  background-color: var(--accent-colour);
+  border: none;
+  font-size: 1.1rem;
+  padding: 12px 30px;
+}
+
+/* Section headings */
+.section-title {
+  margin-bottom: 40px;
+  font-weight: 700;
+  text-align: center;
+  color: var(--heading-colour);
+}
+
+/* Footer styling */
+footer {
+  background-color: var(--primary-colour);
+  color: #ffffff;
+  padding: 30px 0;
+}
+footer a {
+  color: #dceeff;
+  text-decoration: none;
+}
+footer a:hover {
+  text-decoration: underline;
+}
+
+/* Cards */
+.card-custom {
+  border: none;
+  border-radius: 10px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+.card-custom .card-body {
+  padding: 20px;
+}
+
+/* Testimonials */
+.testimonial {
+  background-color: var(--secondary-colour);
+  border-radius: 8px;
+  padding: 20px;
+  margin-bottom: 20px;
+}
+.testimonial p {
+  font-style: italic;
+}
+
+/* FAQ accordion */
+.accordion-button:not(.collapsed) {
+  color: #ffffff;
+  background-color: var(--primary-colour);
+}
+
+/* Responsive spacing */
+.section-padding {
+  padding: 60px 0;
+}
